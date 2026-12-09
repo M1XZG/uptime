@@ -72,17 +72,17 @@
     "url": "https://fa.letmeshoot.it",
     "icon": "https://icons.duckduckgo.com/ip3/fa.letmeshoot.it.ico",
     "slug": "flight-tracker-fa",
-    "status": "down",
+    "status": "up",
     "uptime": "98.90%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.69%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.78%",
-    "time": 1822,
-    "timeDay": 1701,
-    "timeWeek": 1625,
-    "timeMonth": 1463,
-    "timeYear": 1822,
+    "time": 1821,
+    "timeDay": 1692,
+    "timeWeek": 1571,
+    "timeMonth": 1471,
+    "timeYear": 1821,
     "dailyMinutesDown": {
       "2025-12-11": 33,
       "2025-12-25": 436,
@@ -93,7 +93,7 @@
       "2026-04-29": 355,
       "2026-06-19": 130,
       "2026-06-18": 49,
-      "2026-12-09": 1
+      "2026-12-09": 4
     }
   },
   {
@@ -101,16 +101,16 @@
     "url": "https://ft.letmeshoot.it",
     "icon": "https://icons.duckduckgo.com/ip3/ft.letmeshoot.it.ico",
     "slug": "flight-tracker-ft",
-    "status": "down",
+    "status": "up",
     "uptime": "98.89%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.72%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.78%",
     "time": 1115,
-    "timeDay": 1579,
-    "timeWeek": 1258,
-    "timeMonth": 1116,
+    "timeDay": 1544,
+    "timeWeek": 1214,
+    "timeMonth": 1121,
     "timeYear": 1115,
     "dailyMinutesDown": {
       "2025-12-11": 33,
@@ -123,7 +123,7 @@
       "2026-04-29": 355,
       "2026-06-19": 131,
       "2026-06-18": 49,
-      "2026-12-09": 1
+      "2026-12-09": 4
     }
   },
   {
@@ -213,16 +213,16 @@
     "url": "$PI42ADDR",
     "icon": "https://github.com/M1XZG/uptime/blob/30609b3290444207169b106574a77770dd4394a6/assets/icons8-raspberry-100.png",
     "slug": "pi4-2-http-vpn",
-    "status": "down",
+    "status": "up",
     "uptime": "99.36%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.74%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.63%",
     "time": 509,
-    "timeDay": 462,
-    "timeWeek": 456,
-    "timeMonth": 462,
+    "timeDay": 489,
+    "timeWeek": 463,
+    "timeMonth": 463,
     "timeYear": 509,
     "dailyMinutesDown": {
       "2025-12-10": 29,
@@ -251,7 +251,7 @@
       "2026-04-29": 354,
       "2026-06-19": 131,
       "2026-06-18": 48,
-      "2026-12-09": 1
+      "2026-12-09": 4
     }
   },
   {
