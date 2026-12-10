@@ -25,17 +25,17 @@
     "url": "https://dash.rpmdp.com/freeboard/",
     "icon": "https://github.com/M1XZG/uptime/blob/8165bb3f9d996e7ab7df3d81f117104594aa16c4/assets/icons8-dashboard-100.png",
     "slug": "dashboard",
-    "status": "down",
+    "status": "up",
     "uptime": "99.02%",
-    "uptimeDay": "98.78%",
-    "uptimeWeek": "99.83%",
+    "uptimeDay": "98.71%",
+    "uptimeWeek": "99.82%",
     "uptimeMonth": "99.96%",
-    "uptimeYear": "99.90%",
-    "time": 579,
-    "timeDay": 1198,
-    "timeWeek": 751,
-    "timeMonth": 506,
-    "timeYear": 579,
+    "uptimeYear": "99.89%",
+    "time": 578,
+    "timeDay": 1055,
+    "timeWeek": 727,
+    "timeMonth": 505,
+    "timeYear": 578,
     "dailyMinutesDown": {
       "2025-12-11": 33,
       "2026-02-25": 43,
@@ -44,7 +44,7 @@
       "2026-06-19": 130,
       "2026-06-18": 49,
       "2026-08-20": 135,
-      "2026-12-10": 18
+      "2026-12-10": 19
     }
   },
   {
@@ -73,17 +73,17 @@
     "url": "https://fa.letmeshoot.it",
     "icon": "https://icons.duckduckgo.com/ip3/fa.letmeshoot.it.ico",
     "slug": "flight-tracker-fa",
-    "status": "down",
+    "status": "up",
     "uptime": "98.90%",
-    "uptimeDay": "98.80%",
-    "uptimeWeek": "99.83%",
+    "uptimeDay": "98.74%",
+    "uptimeWeek": "99.82%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.78%",
-    "time": 1818,
-    "timeDay": 1401,
-    "timeWeek": 1509,
-    "timeMonth": 1474,
-    "timeYear": 1818,
+    "time": 1816,
+    "timeDay": 1304,
+    "timeWeek": 1471,
+    "timeMonth": 1464,
+    "timeYear": 1816,
     "dailyMinutesDown": {
       "2025-12-11": 33,
       "2025-12-25": 436,
@@ -94,7 +94,7 @@
       "2026-04-29": 355,
       "2026-06-19": 130,
       "2026-06-18": 49,
-      "2026-12-10": 17
+      "2026-12-10": 18
     }
   },
   {
@@ -102,16 +102,16 @@
     "url": "https://ft.letmeshoot.it",
     "icon": "https://icons.duckduckgo.com/ip3/ft.letmeshoot.it.ico",
     "slug": "flight-tracker-ft",
-    "status": "down",
+    "status": "up",
     "uptime": "98.89%",
-    "uptimeDay": "98.82%",
-    "uptimeWeek": "99.83%",
+    "uptimeDay": "98.76%",
+    "uptimeWeek": "99.82%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.77%",
     "time": 1122,
-    "timeDay": 2120,
-    "timeWeek": 1509,
-    "timeMonth": 1201,
+    "timeDay": 1907,
+    "timeWeek": 1467,
+    "timeMonth": 1193,
     "timeYear": 1122,
     "dailyMinutesDown": {
       "2025-12-11": 33,
@@ -124,7 +124,7 @@
       "2026-04-29": 355,
       "2026-06-19": 131,
       "2026-06-18": 49,
-      "2026-12-10": 17
+      "2026-12-10": 18
     }
   },
   {
@@ -216,8 +216,8 @@
     "slug": "pi4-2-http-vpn",
     "status": "down",
     "uptime": "99.36%",
-    "uptimeDay": "98.84%",
-    "uptimeWeek": "99.83%",
+    "uptimeDay": "98.72%",
+    "uptimeWeek": "99.82%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.63%",
     "time": 510,
@@ -251,7 +251,7 @@
       "2026-04-29": 354,
       "2026-06-19": 131,
       "2026-06-18": 48,
-      "2026-12-10": 17
+      "2026-12-10": 18
     }
   },
   {
@@ -259,16 +259,16 @@
     "url": "$EDGEROUTERADDR",
     "icon": "https://github.com/M1XZG/uptime/blob/30609b3290444207169b106574a77770dd4394a6/assets/icons8-asus-100.png",
     "slug": "edge-router-via-vpn",
-    "status": "down",
+    "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "98.87%",
-    "uptimeWeek": "99.84%",
+    "uptimeDay": "98.78%",
+    "uptimeWeek": "99.83%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.92%",
     "time": 247,
-    "timeDay": 262,
-    "timeWeek": 237,
-    "timeMonth": 217,
+    "timeDay": 232,
+    "timeWeek": 229,
+    "timeMonth": 216,
     "timeYear": 247,
     "dailyMinutesDown": {
       "2025-12-15": 59,
@@ -278,7 +278,7 @@
       "2026-06-18": 48,
       "2026-08-14": 33,
       "2026-09-24": 15,
-      "2026-12-10": 16
+      "2026-12-10": 18
     }
   },
   {
@@ -286,17 +286,17 @@
     "url": "$FRITZADDR",
     "icon": "https://github.com/M1XZG/uptime/blob/30609b3290444207169b106574a77770dd4394a6/assets/icons8-fritzbox-100.png",
     "slug": "fritzbox-via-vpn",
-    "status": "down",
+    "status": "up",
     "uptime": "99.71%",
-    "uptimeDay": "98.90%",
-    "uptimeWeek": "99.84%",
+    "uptimeDay": "98.82%",
+    "uptimeWeek": "99.83%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.71%",
-    "time": 626,
-    "timeDay": 1028,
-    "timeWeek": 722,
-    "timeMonth": 655,
-    "timeYear": 626,
+    "time": 625,
+    "timeDay": 849,
+    "timeWeek": 696,
+    "timeMonth": 650,
+    "timeYear": 625,
     "dailyMinutesDown": {
       "2026-04-28": 140,
       "2026-05-15": 20,
@@ -306,7 +306,7 @@
       "2026-08-14": 33,
       "2026-08-20": 134,
       "2026-09-24": 15,
-      "2026-12-10": 16
+      "2026-12-10": 17
     }
   },
   {
@@ -315,11 +315,11 @@
     "icon": "https://github.com/M1XZG/uptime/blob/30609b3290444207169b106574a77770dd4394a6/assets/icons8-ubuntu-100.png",
     "slug": "docktopus-via-vpn",
     "status": "up",
-    "uptime": "99.90%",
-    "uptimeDay": "99.13%",
-    "uptimeWeek": "99.88%",
-    "uptimeMonth": "99.97%",
-    "uptimeYear": "99.90%",
+    "uptime": "99.91%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "99.91%",
     "time": 97,
     "timeDay": 84,
     "timeWeek": 84,
@@ -331,8 +331,7 @@
       "2026-06-19": 131,
       "2026-06-18": 43,
       "2026-08-14": 22,
-      "2026-08-20": 129,
-      "2026-12-10": 13
+      "2026-08-20": 129
     }
   },
   {
@@ -342,9 +341,9 @@
     "slug": "helios-streaming-pc-via-vpn",
     "status": "up",
     "uptime": "99.94%",
-    "uptimeDay": "99.30%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.94%",
     "time": 88,
     "timeDay": 86,
@@ -356,8 +355,7 @@
       "2026-04-28": 84,
       "2026-06-19": 130,
       "2026-06-18": 40,
-      "2026-08-14": 28,
-      "2026-12-10": 10
+      "2026-08-14": 28
     }
   },
   {
@@ -366,11 +364,11 @@
     "icon": "https://github.com/M1XZG/uptime/blob/20bc6239b2b5a3ca5a9fc7fc5a909f8a791e5580/assets/icons8-nas-100.png",
     "slug": "nas-via-vpn",
     "status": "up",
-    "uptime": "99.94%",
-    "uptimeDay": "99.33%",
-    "uptimeWeek": "99.90%",
-    "uptimeMonth": "99.98%",
-    "uptimeYear": "99.94%",
+    "uptime": "99.95%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "99.95%",
     "time": 302,
     "timeDay": 348,
     "timeWeek": 339,
@@ -380,8 +378,7 @@
       "2026-04-28": 84,
       "2026-06-19": 130,
       "2026-06-18": 40,
-      "2026-08-14": 27,
-      "2026-12-10": 10
+      "2026-08-14": 27
     }
   },
   {
@@ -391,9 +388,9 @@
     "slug": "tinkerbell-via-vpn",
     "status": "up",
     "uptime": "99.91%",
-    "uptimeDay": "99.50%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.91%",
     "time": 87,
     "timeDay": 90,
@@ -405,8 +402,7 @@
       "2026-06-19": 130,
       "2026-06-18": 39,
       "2026-08-14": 24,
-      "2026-08-20": 127,
-      "2026-12-10": 7
+      "2026-08-20": 127
     }
   },
   {
@@ -416,9 +412,9 @@
     "slug": "infra01-via-vpn",
     "status": "up",
     "uptime": "99.95%",
-    "uptimeDay": "99.66%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.95%",
     "time": 87,
     "timeDay": 90,
@@ -429,8 +425,7 @@
       "2026-04-28": 79,
       "2026-06-19": 130,
       "2026-06-18": 36,
-      "2026-08-14": 21,
-      "2026-12-10": 5
+      "2026-08-14": 21
     }
   }
 ]
