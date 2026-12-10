@@ -1,7 +1,7 @@
 url: $FRITZADDR
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-10T21:12:40.423Z
+status: up
+code: 200
+responseTime: 1038
+lastUpdated: 2026-12-10T21:25:08.709Z
 startTime: 2026-07-12T11:49:56.687Z
 generator: Upptime <https://github.com/upptime/upptime>
