@@ -214,16 +214,16 @@
     "url": "$PI42ADDR",
     "icon": "https://github.com/M1XZG/uptime/blob/30609b3290444207169b106574a77770dd4394a6/assets/icons8-raspberry-100.png",
     "slug": "pi4-2-http-vpn",
-    "status": "down",
+    "status": "up",
     "uptime": "99.36%",
-    "uptimeDay": "98.72%",
-    "uptimeWeek": "99.82%",
+    "uptimeDay": "98.68%",
+    "uptimeWeek": "99.81%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.63%",
     "time": 510,
-    "timeDay": 943,
-    "timeWeek": 558,
-    "timeMonth": 489,
+    "timeDay": 778,
+    "timeWeek": 548,
+    "timeMonth": 488,
     "timeYear": 510,
     "dailyMinutesDown": {
       "2025-12-11": 32,
@@ -251,7 +251,7 @@
       "2026-04-29": 354,
       "2026-06-19": 131,
       "2026-06-18": 48,
-      "2026-12-10": 18
+      "2026-12-10": 19
     }
   },
   {
