@@ -1,7 +1,7 @@
 url: $PI42ADDR
-status: up
-code: 200
-responseTime: 382
-lastUpdated: 2026-12-20T23:06:59.570Z
+status: down
+code: 0
+responseTime: 0
+lastUpdated: 2026-12-21T07:46:34.919Z
 startTime: 2025-12-15T18:12:35.584Z
 generator: Upptime <https://github.com/upptime/upptime>
