@@ -1,7 +1,7 @@
 url: $INFRA01ADDR
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-21T13:51:45.702Z
+status: up
+code: 200
+responseTime: 85
+lastUpdated: 2026-12-21T14:06:32.139Z
 startTime: 2025-12-15T22:09:17.689Z
 generator: Upptime <https://github.com/upptime/upptime>
