@@ -72,17 +72,17 @@
     "url": "https://fa.letmeshoot.it",
     "icon": "https://icons.duckduckgo.com/ip3/fa.letmeshoot.it.ico",
     "slug": "flight-tracker-fa",
-    "status": "down",
+    "status": "up",
     "uptime": "98.94%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.96%",
-    "uptimeYear": "99.79%",
-    "time": 1807,
-    "timeDay": 1593,
-    "timeWeek": 1552,
+    "uptimeDay": "99.69%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.95%",
+    "uptimeYear": "99.78%",
+    "time": 1806,
+    "timeDay": 1546,
+    "timeWeek": 1542,
     "timeMonth": 1503,
-    "timeYear": 1844,
+    "timeYear": 1843,
     "dailyMinutesDown": {
       "2025-12-25": 436,
       "2025-12-29": 18,
@@ -93,7 +93,7 @@
       "2026-06-19": 130,
       "2026-06-18": 49,
       "2026-12-10": 18,
-      "2026-12-23": 1
+      "2026-12-23": 4
     }
   },
   {
@@ -101,17 +101,17 @@
     "url": "https://ft.letmeshoot.it",
     "icon": "https://icons.duckduckgo.com/ip3/ft.letmeshoot.it.ico",
     "slug": "flight-tracker-ft",
-    "status": "down",
+    "status": "up",
     "uptime": "98.92%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.96%",
+    "uptimeDay": "99.72%",
+    "uptimeWeek": "99.96%",
+    "uptimeMonth": "99.95%",
     "uptimeYear": "99.78%",
     "time": 1116,
-    "timeDay": 1620,
-    "timeWeek": 974,
-    "timeMonth": 1170,
-    "timeYear": 1130,
+    "timeDay": 1571,
+    "timeWeek": 962,
+    "timeMonth": 1168,
+    "timeYear": 1129,
     "dailyMinutesDown": {
       "2025-12-24": 16,
       "2025-12-25": 436,
@@ -123,7 +123,7 @@
       "2026-06-19": 131,
       "2026-06-18": 49,
       "2026-12-10": 18,
-      "2026-12-23": 0
+      "2026-12-23": 4
     }
   },
   {
@@ -221,8 +221,8 @@
     "uptimeYear": "99.67%",
     "time": 508,
     "timeDay": 434,
-    "timeWeek": 401,
-    "timeMonth": 471,
+    "timeWeek": 390,
+    "timeMonth": 470,
     "timeYear": 507,
     "dailyMinutesDown": {
       "2025-12-25": 439,
