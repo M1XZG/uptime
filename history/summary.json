@@ -334,11 +334,11 @@
     "url": "$HELIOSADDR",
     "icon": "https://github.com/M1XZG/uptime/blob/30609b3290444207169b106574a77770dd4394a6/assets/icons8-windows-100.png",
     "slug": "helios-streaming-pc-via-vpn",
-    "status": "down",
+    "status": "up",
     "uptime": "99.94%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.79%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.75%",
+    "uptimeMonth": "99.94%",
     "uptimeYear": "99.94%",
     "time": 88,
     "timeDay": 84,
@@ -352,7 +352,7 @@
       "2026-06-18": 40,
       "2026-08-14": 28,
       "2026-12-21": 20,
-      "2026-12-23": 1
+      "2026-12-23": 5
     }
   },
   {
