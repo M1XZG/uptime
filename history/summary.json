@@ -4,10 +4,10 @@
     "url": "$BBZORADMIN",
     "icon": "https://github.com/M1XZG/uptime/blob/7e7dbfb2d11377a0138c761547051a748b193db9/assets/zoraxy.png",
     "slug": "zoraxy",
-    "status": "up",
+    "status": "down",
     "uptime": "99.97%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.87%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 453,
@@ -17,7 +17,8 @@
     "timeYear": 444,
     "dailyMinutesDown": {
       "2026-02-25": 43,
-      "2026-10-21": 55
+      "2026-10-21": 55,
+      "2026-12-30": 2
     }
   },
   {
@@ -25,11 +26,11 @@
     "url": "https://dash.rpmdp.com/freeboard/",
     "icon": "https://github.com/M1XZG/uptime/blob/8165bb3f9d996e7ab7df3d81f117104594aa16c4/assets/icons8-dashboard-100.png",
     "slug": "dashboard",
-    "status": "up",
+    "status": "down",
     "uptime": "99.07%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.96%",
+    "uptimeDay": "99.90%",
+    "uptimeWeek": "99.99%",
+    "uptimeMonth": "99.95%",
     "uptimeYear": "99.90%",
     "time": 573,
     "timeDay": 469,
@@ -43,7 +44,8 @@
       "2026-06-19": 130,
       "2026-06-18": 49,
       "2026-08-20": 135,
-      "2026-12-10": 19
+      "2026-12-10": 19,
+      "2026-12-30": 1
     }
   },
   {
@@ -51,10 +53,10 @@
     "url": "https://fb.letmeshoot.it/login",
     "icon": "https://github.com/M1XZG/uptime/blob/30609b3290444207169b106574a77770dd4394a6/assets/icons8-cloud-storage-100.png",
     "slug": "fileserver",
-    "status": "up",
+    "status": "down",
     "uptime": "99.89%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.88%",
     "time": 394,
@@ -64,7 +66,8 @@
     "timeYear": 389,
     "dailyMinutesDown": {
       "2026-02-25": 42,
-      "2026-11-14": 583
+      "2026-11-14": 583,
+      "2026-12-30": 1
     }
   },
   {
@@ -72,11 +75,11 @@
     "url": "https://fa.letmeshoot.it",
     "icon": "https://icons.duckduckgo.com/ip3/fa.letmeshoot.it.ico",
     "slug": "flight-tracker-fa",
-    "status": "up",
+    "status": "down",
     "uptime": "98.96%",
-    "uptimeDay": "99.70%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.95%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.87%",
     "time": 1800,
     "timeDay": 1662,
@@ -91,7 +94,7 @@
       "2026-06-19": 130,
       "2026-06-18": 49,
       "2026-12-10": 18,
-      "2026-12-30": 4
+      "2026-12-30": 1
     }
   },
   {
@@ -100,10 +103,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/ft.letmeshoot.it.ico",
     "slug": "flight-tracker-ft",
     "status": "up",
-    "uptime": "98.94%",
-    "uptimeDay": "99.72%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.95%",
+    "uptime": "98.95%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.96%",
     "uptimeYear": "99.87%",
     "time": 1114,
     "timeDay": 848,
@@ -117,8 +120,7 @@
       "2026-04-29": 355,
       "2026-06-19": 131,
       "2026-06-18": 49,
-      "2026-12-10": 18,
-      "2026-12-30": 4
+      "2026-12-10": 18
     }
   },
   {
@@ -255,7 +257,7 @@
     "uptimeYear": "99.93%",
     "time": 244,
     "timeDay": 172,
-    "timeWeek": 183,
+    "timeWeek": 172,
     "timeMonth": 210,
     "timeYear": 250,
     "dailyMinutesDown": {
@@ -282,7 +284,7 @@
     "uptimeYear": "99.73%",
     "time": 623,
     "timeDay": 520,
-    "timeWeek": 518,
+    "timeWeek": 523,
     "timeMonth": 635,
     "timeYear": 619,
     "dailyMinutesDown": {
@@ -337,7 +339,7 @@
     "uptimeYear": "99.94%",
     "time": 88,
     "timeDay": 84,
-    "timeWeek": 83,
+    "timeWeek": 84,
     "timeMonth": 84,
     "timeYear": 87,
     "dailyMinutesDown": {
