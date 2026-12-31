@@ -6,7 +6,7 @@
 # Your changes will be overwritten when the Upptime template updates (by default, weekly)
 # Instead, change .upptimerc.yml configuration and the workflows will be generated accordingly.
 #
-# 🔼 Upptime @v1.46.5
+# 🔼 Upptime @v1.46.6
 # GitHub-powered open-source uptime monitor and status page by Anand Chowdhary
 
 # * Source: https://github.com/upptime/upptime
@@ -49,13 +49,13 @@ jobs:
           ref: ${{ github.head_ref || github.ref_name }}
           token: ${{ steps.app_token.outputs.token || secrets.GH_PAT || github.token }}
       - name: Update template
-        uses: upptime/uptime-monitor@v1.46.5
+        uses: upptime/uptime-monitor@v1.46.6
         with:
           command: "update-template"
         env:
           GH_PAT: ${{ steps.app_token.outputs.token || secrets.GH_PAT || github.token }}
       - name: Update response time
-        uses: upptime/uptime-monitor@v1.46.5
+        uses: upptime/uptime-monitor@v1.46.6
         with:
           command: "response-time"
         env:
@@ -63,7 +63,7 @@ jobs:
           # Configure the secret allowlist in .upptimerc.yml; do not edit this workflow directly.
           SECRETS_CONTEXT: '{"BBZORADMIN":${{ toJson(secrets.BBZORADMIN) }},"DOCKTOPUSADDR":${{ toJson(secrets.DOCKTOPUSADDR) }},"EDGEROUTERADDR":${{ toJson(secrets.EDGEROUTERADDR) }},"FRITZADDR":${{ toJson(secrets.FRITZADDR) }},"HELIOSADDR":${{ toJson(secrets.HELIOSADDR) }},"INFRA01ADDR":${{ toJson(secrets.INFRA01ADDR) }},"NASADDR":${{ toJson(secrets.NASADDR) }},"NOTIFICATION_DISCORD_WEBHOOK_URL":${{ toJson(secrets.NOTIFICATION_DISCORD_WEBHOOK_URL) }},"NOTIFICATION_EMAIL":${{ toJson(secrets.NOTIFICATION_EMAIL) }},"NOTIFICATION_EMAIL_FROM":${{ toJson(secrets.NOTIFICATION_EMAIL_FROM) }},"NOTIFICATION_EMAIL_SMTP":${{ toJson(secrets.NOTIFICATION_EMAIL_SMTP) }},"NOTIFICATION_EMAIL_SMTP_HOST":${{ toJson(secrets.NOTIFICATION_EMAIL_SMTP_HOST) }},"NOTIFICATION_EMAIL_SMTP_PASSWORD":${{ toJson(secrets.NOTIFICATION_EMAIL_SMTP_PASSWORD) }},"NOTIFICATION_EMAIL_SMTP_PORT":${{ toJson(secrets.NOTIFICATION_EMAIL_SMTP_PORT) }},"NOTIFICATION_EMAIL_SMTP_USERNAME":${{ toJson(secrets.NOTIFICATION_EMAIL_SMTP_USERNAME) }},"NOTIFICATION_EMAIL_TO":${{ toJson(secrets.NOTIFICATION_EMAIL_TO) }},"PI42ADDR":${{ toJson(secrets.PI42ADDR) }},"TINKERBELLADDR":${{ toJson(secrets.TINKERBELLADDR) }}}'
       - name: Update summary in README
-        uses: upptime/uptime-monitor@v1.46.5
+        uses: upptime/uptime-monitor@v1.46.6
         with:
           command: "readme"
         env:
@@ -82,13 +82,13 @@ jobs:
           node-version: "20"
       - name: Generate graphs directly if dispatch fails
         if: steps.dispatch_graphs.outcome == 'failure'
-        uses: upptime/uptime-monitor@v1.46.5
+        uses: upptime/uptime-monitor@v1.46.6
         with:
           command: "graphs"
         env:
           GH_PAT: ${{ steps.app_token.outputs.token || secrets.GH_PAT || github.token }}
       - name: Generate site
-        uses: upptime/uptime-monitor@v1.46.5
+        uses: upptime/uptime-monitor@v1.46.6
         with:
           command: "site"
         env:
